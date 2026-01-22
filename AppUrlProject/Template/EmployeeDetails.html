@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+        a{
+            color: rgb(59, 15, 129);
+            text-align: center;
+        }
+    </style>
+</body>
+<style>
+    h1{
+        color: rgb(21, 20, 20);
+        text-align: center;
+    }
+ </style>
+<body>
+    <h1>Employee Details</h1>
+     <table border="2px" style="width: 35%; margin: 0 auto; border-collapse: collapse;">
+    <tr style="background-color: #0a0810; color: white;">
+        <th>Id</th>
+        <th>Name</th>
+        <th>Role</th>
+        <th>Salary</th>
+    </tr>
+    {% for emp in Employee_Data %}
+    <tr>
+        <td>{{ emp.emp_Id }}</td>
+        <td>{{ emp.emp_Name }}</td>
+        <td>{{ emp.emp_Role }}</td>
+        <td>{{ emp.emp_Salary }}</td>
+    </tr>
+    {% endfor %}
+     </table>
+    
+    <a href="http://127.0.0.1:8000/MobileDetails/MobileDataView/">Mobiles Details</a>
+    
+</html>
